@@ -224,7 +224,7 @@ golang.org/x/time/rate
 # google.golang.org/genproto/googleapis/rpc v0.0.0-20260706201446-f0a921348800
 ## explicit; go 1.25.0
 google.golang.org/genproto/googleapis/rpc/status
-# google.golang.org/grpc v1.84.0
+# google.golang.org/grpc v1.84.0 => github.com/stolostron/grpc-go v0.0.0-20261214232256-10e40d930593
 ## explicit; go 1.25.0
 google.golang.org/grpc
 google.golang.org/grpc/attributes
@@ -783,3 +783,4 @@ sigs.k8s.io/structured-merge-diff/v6/value
 ## explicit; go 1.22
 sigs.k8s.io/yaml
 # sigs.k8s.io/apiserver-network-proxy/konnectivity-client => ./konnectivity-client
+# google.golang.org/grpc => github.com/stolostron/grpc-go v0.0.0-20261214232256-10e40d930593
